@@ -38,7 +38,7 @@ const Home: NextPage<Props> = ({ articles }) => {
         >
           <Grid item width='80%'>
             <Typography variant='h2' sx={{ fontWeight: 'bold' }} letterSpacing={1}>
-              Kengo Sonoda
+              CafeleLab.inc
             </Typography>
             <Typography variant='h3' color='text.secondary' letterSpacing={1}>
               Let me help with your project.

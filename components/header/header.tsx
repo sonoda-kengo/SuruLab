@@ -11,7 +11,7 @@ export default function Header() {
     <AppBar position='static' sx={{ letterSpacing: 2 }} color='primary'>
       <Toolbar disableGutters>
         <Typography variant='h6' component='a' href='/' ml={responsibleMargin}>
-          KG
+          CafeleLab.inc
         </Typography>
         <Box ml='auto' mr={responsibleMargin} display='flex' alignItems='center'>
           <Link href='/about'>
