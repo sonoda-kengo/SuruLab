@@ -38,7 +38,7 @@ const Home: NextPage<Props> = ({ articles }) => {
         >
           <Grid item width='80%'>
             <Typography variant='h2' sx={{ fontWeight: 'bold' }} letterSpacing={1}>
-              CafeleLab.inc
+              SuruLab.inc
             </Typography>
             <Typography variant='h3' color='text.secondary' letterSpacing={1}>
               Let me help with your project.
@@ -190,8 +190,8 @@ const Home: NextPage<Props> = ({ articles }) => {
             <Grid item>
               <List>
                 <RowListItem itemKey='name' itemValue='Sonoda Kengo' />
-                <RowListItem itemKey='adress' itemValue='Setagaya, Tokyo' />
-                <RowListItem itemKey='e-mail' itemValue='kengob6@gmail.com' />
+                <RowListItem itemKey='adress' itemValue='Shibuya, Tokyo' />
+                <RowListItem itemKey='e-mail' itemValue='surulab.inc@gmail.com' />
               </List>
               <Grid container>
                 <Grid item>
