@@ -16,7 +16,7 @@ export default function Contact() {
           <Grid item xs={12} md={6}>
             <List>
               <RowListItem itemKey='name' itemValue='Sonoda Kengo' />
-              <RowListItem itemKey='adress' itemValue='Shibuya, Tokyo' />
+              <RowListItem itemKey='adress' itemValue='Amsterdam, the Netherlands' />
               <RowListItem itemKey='e-mail' itemValue='surulab.inc@gmail.com' />
             </List>
           </Grid>

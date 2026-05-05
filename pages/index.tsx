@@ -9,6 +9,7 @@ import Layout from 'components/layout';
 import { RowListItem } from 'components/list/row-list-item';
 import { fetchArticles } from 'features/rss/fetchArticles';
 import LatestNoteArticle from 'features/rss/latest-note-article';
+import { Ai_202511 } from 'features/work/ai-202511';
 import { Be_202304 } from 'features/work/be-202304';
 import { Fe_202401 } from 'features/work/fe-202401';
 import { Se_202104 } from 'features/work/se-202104';
@@ -38,7 +39,7 @@ const Home: NextPage<Props> = ({ articles }) => {
         >
           <Grid item width='80%'>
             <Typography variant='h2' sx={{ fontWeight: 'bold' }} letterSpacing={1}>
-              SuruLab.inc
+              SuruLab
             </Typography>
             <Typography variant='h3' color='text.secondary' letterSpacing={1}>
               Let me help with your project.
@@ -93,8 +94,7 @@ const Home: NextPage<Props> = ({ articles }) => {
               <Grid item xs={12} md={4}>
                 <Box bgcolor='#fdf3c687' padding={2}>
                   <Typography mb={2}>University: Tokyo Institute of Technology</Typography>
-                  <Typography mb={2}>Location: Kagoshima, Japan</Typography>
-                  <Typography mb={2}>Current Location: Tokyo, Japan</Typography>
+                  <Typography mb={2}>Current Location: Amsterdam, the Netherlands</Typography>
                 </Box>
               </Grid>
               <Grid item xs={12} md={8}>
@@ -102,11 +102,15 @@ const Home: NextPage<Props> = ({ articles }) => {
                   <Typography mb={2}>My Skills</Typography>
                   <Typography mb={2}>Frontend :</Typography>
                   <Typography mb={2} ml={2}>
-                    - TypeScript, React, Next.js
+                    - TypeScript, React, Next.js, Nuxt
                   </Typography>
                   <Typography mb={2}>Backend :</Typography>
                   <Typography mb={2} ml={2}>
-                    - Python (Django), PHP (Laravel), Node.js, C#
+                    - Python (Django, FastAPI), PHP (Laravel), Node.js, C#
+                  </Typography>
+                  <Typography mb={2}>AI / Agent :</Typography>
+                  <Typography mb={2} ml={2}>
+                    - Mastra
                   </Typography>
                 </Item>
               </Grid>
@@ -133,6 +137,9 @@ const Home: NextPage<Props> = ({ articles }) => {
             </Grid>
             <Grid item>
               <Grid container spacing={4}>
+                <Grid item>
+                  <Ai_202511 />
+                </Grid>
                 <Grid item>
                   <Fe_202401 />
                 </Grid>
@@ -190,7 +197,7 @@ const Home: NextPage<Props> = ({ articles }) => {
             <Grid item>
               <List>
                 <RowListItem itemKey='name' itemValue='Sonoda Kengo' />
-                <RowListItem itemKey='adress' itemValue='Shibuya, Tokyo' />
+                <RowListItem itemKey='adress' itemValue='Amsterdam, the Netherlands' />
                 <RowListItem itemKey='e-mail' itemValue='surulab.inc@gmail.com' />
               </List>
               <Grid container>
