@@ -202,7 +202,7 @@ const Home: NextPage<Props> = ({ articles }) => {
               </List>
               <Grid container>
                 <Grid item>
-                  <HoverIcon src='/logo/tool/github_black.svg' title='git Hub' subTitle='3 years' />
+                  <HoverIcon src='/logo/tool/github_black.svg' title='git Hub' startDate={new Date('2021-04-01')} />
                 </Grid>
                 <Grid item>
                   <Link target='_blank' href='https://github.com/sonoda-kengo'>
