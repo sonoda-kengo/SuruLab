@@ -69,8 +69,8 @@ export default function SipWriteSupport() {
 
             <Divider />
             <Typography variant='body2' color='text.secondary'>
-              SipWrite AI is made by SuruLab. For general inquiries, visit the{' '}
-              <Link href='/contact'>SuruLab contact page</Link>.
+              Read the <Link href='/sipwrite/privacy'>SipWrite AI Privacy Policy</Link>. For general
+              inquiries, visit the <Link href='/contact'>SuruLab contact page</Link>.
             </Typography>
           </Stack>
         </Box>
