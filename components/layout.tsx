@@ -11,8 +11,8 @@ export default function Layout({ children }: LayoutProps) {
   return (
     <>
       <Header />
-      <Container>
-        <Box mb={6}>
+      <Container maxWidth='lg'>
+        <Box mb={{ xs: 8, md: 12 }}>
           <main>{children}</main>
         </Box>
       </Container>

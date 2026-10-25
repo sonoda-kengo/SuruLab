@@ -1,14 +1,11 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
+module.exports = {
   reactStrictMode: true,
   swcMinify: true,
-  output: "export",
-};
-const nextTranslate = require('next-translate');
-
-module.exports = nextConfig;
-module.exports = nextTranslate();
-module.exports = {
+  i18n: {
+    locales: ['en', 'ja'],
+    defaultLocale: 'en',
+  },
   async rewrites() {
     return [
       {
@@ -17,8 +14,6 @@ module.exports = {
       },
     ];
   },
-};
-module.exports = {
   images: {
     domains: ['assets.st-note.com'],
   },
