@@ -8,10 +8,10 @@ export default function SipWriteSupport() {
     <Layout>
       <>
         <Head>
-          <title>SipWrite AI Support | SuruLab</title>
+          <title>SipWrite Support | SuruLab</title>
           <meta
             name='description'
-            content='Get help with SipWrite AI. Contact support for questions, bug reports, and feedback.'
+            content='Get help with SipWrite. Contact support for questions, bug reports, and feedback.'
           />
         </Head>
         <Box sx={{ maxWidth: 760, mx: 'auto', py: { xs: 5, md: 9 } }}>
@@ -19,10 +19,10 @@ export default function SipWriteSupport() {
             SURULAB · APP SUPPORT
           </Typography>
           <Typography component='h1' variant='h3' fontWeight='bold' sx={{ mt: 1, mb: 2 }}>
-            SipWrite AI Support
+            SipWrite Support
           </Typography>
           <Typography variant='h6' color='text.secondary' fontWeight='regular' sx={{ mb: 5 }}>
-            SipWrite AI is a writing assistant that helps you review and improve your writing.
+            SipWrite is a writing assistant that helps you review and improve your writing.
             We&apos;re here to help if you have a question or run into a problem.
           </Typography>
 
@@ -38,11 +38,11 @@ export default function SipWriteSupport() {
               </Typography>
               <Button
                 component='a'
-                href='mailto:surulab.inc@gmail.com?subject=SipWrite%20AI%20Support'
+                href='mailto:surulab.inc@gmail.com?subject=SipWrite%20Support'
                 variant='contained'
                 sx={{ color: 'text.primary', textTransform: 'none', fontWeight: 'bold' }}
               >
-                Email SipWrite AI Support
+                Email SipWrite Support
               </Button>
               <Typography variant='body2' color='text.secondary' mt={1.5}>
                 <MuiLink href='mailto:surulab.inc@gmail.com'>surulab.inc@gmail.com</MuiLink>
@@ -69,7 +69,7 @@ export default function SipWriteSupport() {
 
             <Divider />
             <Typography variant='body2' color='text.secondary'>
-              Read the <Link href='/sipwrite/privacy'>SipWrite AI Privacy Policy</Link>. For general
+              Read the <Link href='/sipwrite/privacy'>SipWrite Privacy Policy</Link>. For general
               inquiries, visit the <Link href='/contact'>SuruLab contact page</Link>.
             </Typography>
           </Stack>

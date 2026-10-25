@@ -10,10 +10,10 @@ export default function SipWritePrivacy() {
     <Layout>
       <>
         <Head>
-          <title>SipWrite AI Privacy Policy | SuruLab</title>
+          <title>SipWrite Privacy Policy | SuruLab</title>
           <meta
             name='description'
-            content='Learn how SipWrite AI handles submitted writing, service data, and privacy requests.'
+            content='Learn how SipWrite handles submitted writing, service data, and privacy requests.'
           />
         </Head>
         <Box sx={{ maxWidth: 800, mx: 'auto', py: { xs: 5, md: 9 } }}>
@@ -21,15 +21,15 @@ export default function SipWritePrivacy() {
             SURULAB · PRIVACY
           </Typography>
           <Typography component='h1' variant='h3' fontWeight='bold' sx={{ mt: 1, mb: 1 }}>
-            SipWrite AI Privacy Policy
+            SipWrite Privacy Policy
           </Typography>
           <Typography color='text.secondary' sx={{ mb: 5 }}>
             Effective date: October 25, 2026
           </Typography>
 
           <Typography sx={sectionSx}>
-            This policy explains how SuruLab (“we,” “us,” or “our”) handles information when you
-            use SipWrite AI. If you have questions or want to make a privacy request, contact us at{' '}
+            This policy explains how SuruLab (“we,” “us,” or “our”) handles information when you use
+            SipWrite. If you have questions or want to make a privacy request, contact us at{' '}
             <MuiLink href='mailto:surulab.inc@gmail.com'>surulab.inc@gmail.com</MuiLink>.
           </Typography>
 
@@ -39,7 +39,7 @@ export default function SipWritePrivacy() {
                 Information we handle
               </Typography>
               <Typography color='text.secondary' paragraph>
-                When you ask SipWrite AI to review or improve writing, the text and instructions you
+                When you ask SipWrite to review or improve writing, the text and instructions you
                 submit, along with the generated response, are processed to provide that feature.
                 Please do not submit sensitive personal information that is not needed for your
                 request.
@@ -57,7 +57,7 @@ export default function SipWritePrivacy() {
                 How information is used and shared
               </Typography>
               <Typography color='text.secondary' paragraph>
-                Submitted writing is sent to SipWrite AI&apos;s service for processing. To generate
+                Submitted writing is sent to SipWrite&apos;s service for processing. To generate
                 suggestions, the relevant text may be shared with third-party AI service providers
                 acting on our behalf. Those providers process it to return the requested result and
                 under their applicable terms and privacy practices.
@@ -98,7 +98,7 @@ export default function SipWritePrivacy() {
                 about your information.
               </Typography>
               <Typography color='text.secondary'>
-                SipWrite AI is not intended for children under 13, and we do not knowingly collect
+                SipWrite is not intended for children under 13, and we do not knowingly collect
                 personal information from children under 13.
               </Typography>
             </Box>
@@ -118,7 +118,7 @@ export default function SipWritePrivacy() {
 
           <Divider sx={{ my: 4 }} />
           <Typography variant='body2' color='text.secondary'>
-            Need help with the app? Visit <Link href='/sipwrite/support'>SipWrite AI Support</Link>.
+            Need help with the app? Visit <Link href='/sipwrite/support'>SipWrite Support</Link>.
           </Typography>
         </Box>
       </>
