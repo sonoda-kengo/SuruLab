@@ -42,11 +42,7 @@ export default function About() {
           </Typography>
         </Box>
 
-        <Grid
-          container
-          spacing={{ xs: 4, md: 8 }}
-          sx={{ py: 5 }}
-        >
+        <Grid container spacing={{ xs: 4, md: 8 }} sx={{ py: 5 }}>
           <Grid item xs={12} md={4}>
             <Typography variant='overline' color='text.secondary' letterSpacing={1.2}>
               {locale === 'ja' ? '01' : '01'}
@@ -61,11 +57,7 @@ export default function About() {
             </Typography>
           </Grid>
         </Grid>
-        <Grid
-          container
-          spacing={{ xs: 4, md: 8 }}
-          sx={{ py: 5 }}
-        >
+        <Grid container spacing={{ xs: 4, md: 8 }} sx={{ py: 5 }}>
           <Grid item xs={12} md={4}>
             <Typography variant='overline' color='text.secondary' letterSpacing={1.2}>
               02
@@ -80,11 +72,7 @@ export default function About() {
             </Typography>
           </Grid>
         </Grid>
-        <Grid
-          container
-          spacing={{ xs: 4, md: 8 }}
-          sx={{ py: 5 }}
-        >
+        <Grid container spacing={{ xs: 4, md: 8 }} sx={{ py: 5 }}>
           <Grid item xs={12} md={4}>
             <Typography variant='overline' color='text.secondary' letterSpacing={1.2}>
               03
@@ -95,9 +83,14 @@ export default function About() {
           </Grid>
           <Grid item xs={12} md={8}>
             <Stack direction='row' justifyContent='space-between' alignItems='center' gap={2}>
-              <Typography variant='h6' fontWeight={400} color='text.secondary'>
-                {copy.educationText}
-              </Typography>
+              <Box>
+                <Typography variant='h6' fontWeight={400} color='text.secondary'>
+                  {copy.educationText}
+                </Typography>
+                <Typography variant='body2' color='text.secondary' sx={{ mt: 0.5 }}>
+                  {copy.educationFocus}
+                </Typography>
+              </Box>
               <MuiLink
                 href='https://www.linkedin.com/in/kengo-sonoda-011941242/'
                 target='_blank'

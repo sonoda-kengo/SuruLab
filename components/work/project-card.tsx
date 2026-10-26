@@ -7,10 +7,9 @@ import { Project, projectText } from 'features/work/projects';
 interface ProjectCardProps {
   project: Project;
   locale: SiteLocale;
-  index?: string;
 }
 
-export function ProjectCard({ project, locale, index }: ProjectCardProps) {
+export function ProjectCard({ project, locale }: ProjectCardProps) {
   const text = projectText(project, locale);
 
   return (
@@ -31,8 +30,7 @@ export function ProjectCard({ project, locale, index }: ProjectCardProps) {
       <Stack direction={{ xs: 'column', md: 'row' }} spacing={{ xs: 1.2, md: 3 }}>
         <Box sx={{ minWidth: { md: 164 }, pt: 0.4 }}>
           <Typography variant='overline' color='text.secondary' letterSpacing={1}>
-            {index ? `${index} / ` : ''}
-            {project.period}
+            {text.period}
           </Typography>
           <Typography variant='caption' display='block' color='text.secondary'>
             {text.category}

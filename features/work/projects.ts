@@ -3,7 +3,7 @@ import type { SiteLocale } from 'features/i18n/site-copy';
 export interface Project {
   slug: string;
   category: { en: string; ja: string };
-  period: string;
+  period: { en: string; ja: string };
   title: { en: string; ja: string };
   summary: { en: string; ja: string };
   role: { en: string; ja: string };
@@ -15,7 +15,7 @@ export const projects: Project[] = [
   {
     slug: 'sipwrite',
     category: { en: 'Personal product · iPad', ja: '個人プロダクト · iPad' },
-    period: '2026 —',
+    period: { en: '2026 —', ja: '2026年 —' },
     title: { en: 'SipWrite', ja: 'SipWrite' },
     summary: {
       en: 'An English writing coach that combines a local-first diary, Apple Pencil input, and optional AI feedback.',
@@ -48,15 +48,15 @@ export const projects: Project[] = [
   {
     slug: 'ai-workflows',
     category: { en: 'AI engineering · Freelance', ja: 'AIエンジニアリング · Freelance' },
-    period: '2025 —',
+    period: { en: '2026 —', ja: '2026年 —' },
     title: { en: 'Knowledge search & AI workflows', ja: '社内ナレッジ検索とAIワークフロー' },
     summary: {
-      en: 'Internal knowledge tools that pair semantic search with AI agents for multi-step business workflows.',
-      ja: 'セマンティック検索とAIエージェントを組み合わせ、社内情報の検索や複数ステップの業務を支援。',
+      en: 'Mastra-powered AI agents that automate internal workflows, supported by semantic search over company knowledge.',
+      ja: 'Mastraを使ったAIエージェントで業務フローを自動化し、社内ナレッジのセマンティック検索と連携。',
     },
     role: {
-      en: 'AI engineer · Full-stack / AI engineer',
-      ja: 'AIエンジニア · Full-stack / AI engineer',
+      en: 'Full Stack / AI Engineer · Mastra agent development',
+      ja: 'Full Stack / AI Engineer · Mastraを使ったAIエージェント開発',
     },
     stack: [
       'Python',
@@ -69,21 +69,21 @@ export const projects: Project[] = [
     ],
     highlights: {
       en: [
-        'Built a RAG pipeline for semantic search and question answering over internal documents.',
-        'Designed agent workflows from stakeholder discovery through production iteration.',
-        'Connected search and orchestration services to a web interface and API layer.',
+        'Building AI agents with Mastra to automate multi-step internal workflows (since April 2026).',
+        'Mapping stakeholder needs and business processes into practical agent workflows.',
+        'Connecting agent orchestration, internal knowledge search, APIs, and web interfaces.',
       ],
       ja: [
-        '社内文書を対象にしたRAGパイプラインを構築し、検索と質問応答を実現。',
-        '関係者へのヒアリングから本番投入後の改善まで、エージェントの業務フローを設計。',
-        '検索とオーケストレーションをWeb画面・APIに統合。',
+        '2026年4月からMastraを使ったAIエージェントを開発し、複数ステップの社内業務を自動化。',
+        '関係者へのヒアリングと業務分析をもとに、実用的なエージェントフローを設計。',
+        'エージェントのオーケストレーション、社内ナレッジ検索、API、Web画面を連携。',
       ],
     },
   },
   {
     slug: 'building-data-assistant',
     category: { en: 'Business application', ja: '業務アプリケーション' },
-    period: '2024 — 2025',
+    period: { en: '2024 — 2025', ja: '2024 — 2025' },
     title: { en: 'Building data input assistant', ja: '建物情報の入力支援アプリ' },
     summary: {
       en: 'A web application that helps teams enter and verify structured information about buildings.',
@@ -110,7 +110,7 @@ export const projects: Project[] = [
   {
     slug: 'hotel-operations',
     category: { en: 'SaaS · Hotel operations', ja: 'SaaS · ホテル運用' },
-    period: '2022 — 2025',
+    period: { en: '2022 — 2025', ja: '2022 — 2025' },
     title: { en: 'Hotel operations platform', ja: 'ホテル運用プラットフォーム' },
     summary: {
       en: 'A hotel operations SaaS for coordinating room cleaning and day-to-day workflows.',
@@ -134,7 +134,7 @@ export const projects: Project[] = [
   {
     slug: 'aec-tools',
     category: { en: 'AEC · CAD / BIM', ja: '建設・建築 · CAD / BIM' },
-    period: '2020 — 2023',
+    period: { en: '2020 — 2023', ja: '2020 — 2023' },
     title: { en: 'Tools for architecture and construction', ja: '建築・建設業界向けの業務ツール' },
     summary: {
       en: 'Web and desktop systems for architecture, engineering, and construction workflows, including CAD and BIM-related tools.',
@@ -161,6 +161,7 @@ export const projects: Project[] = [
 ];
 
 export const projectText = (project: Project, locale: SiteLocale) => ({
+  period: project.period[locale],
   category: project.category[locale],
   title: project.title[locale],
   summary: project.summary[locale],

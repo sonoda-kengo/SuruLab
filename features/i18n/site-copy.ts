@@ -49,7 +49,8 @@ export const siteCopy = {
       approachText:
         'I start by understanding the people and workflows behind a request, then make the scope concrete, deliver in small steps, and improve the product using real feedback.',
       education: 'Education',
-      educationText: 'Tokyo Institute of Technology · B.Eng.',
+      educationText: 'Tokyo Institute of Technology · BSc, Natural Sciences',
+      educationFocus: 'Peptide engineering and molecular design',
       linkedin: 'View LinkedIn profile',
     },
     blog: {
@@ -121,7 +122,8 @@ export const siteCopy = {
       approachText:
         '利用者や業務の流れを理解してから要件と範囲を具体化し、小さくリリースして、実際のフィードバックをもとに改善します。',
       education: '学歴',
-      educationText: '東京工業大学 · 学士（工学）',
+      educationText: '東京工業大学 · 理学士（自然科学）',
+      educationFocus: 'ペプチド工学・分子設計を専攻',
       linkedin: 'LinkedInプロフィール',
     },
     blog: {

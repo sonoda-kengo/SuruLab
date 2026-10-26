@@ -5,12 +5,12 @@ export const Ai_202511 = () => {
   return (
     <Grid container spacing={1}>
       <Grid item xs={12} md={3} my={2}>
-        <Typography color='text.secondary'>Nov.2025 - PRESENT</Typography>
+        <Typography color='text.secondary'>Apr.2026 - PRESENT</Typography>
       </Grid>
       <HoverGrid>
         <Grid margin={2}>
           <Typography variant='h5' mb={1}>
-            AI Engineer
+            Full Stack / AI Engineer
           </Typography>
           <Box>
             <Typography>

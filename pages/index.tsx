@@ -25,12 +25,12 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
   const experience =
     locale === 'ja'
       ? [
-          ['2026 —', 'Freelance · Full Stack / AI Engineer'],
+          ['2026年4月 —', 'Freelance · Mastraを使ったAIエージェント開発'],
           ['2024 — 2025', 'Freelance · Product Manager'],
           ['2022 — 2025', 'Freelance · Backend Engineer'],
         ]
       : [
-          ['2026 — now', 'Freelance · Full Stack / AI Engineer'],
+          ['Apr 2026 — now', 'Freelance · AI agent development with Mastra'],
           ['2024 — 2025', 'Freelance · Product Manager'],
           ['2022 — 2025', 'Freelance · Backend Engineer'],
         ];
@@ -144,13 +144,8 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
             </MuiLink>
           </Stack>
           <Box>
-            {featuredProjects.map((project, index) => (
-              <ProjectCard
-                key={project.slug}
-                project={project}
-                locale={locale}
-                index={`0${index + 1}`}
-              />
+            {featuredProjects.map((project) => (
+              <ProjectCard key={project.slug} project={project} locale={locale} />
             ))}
           </Box>
         </Box>

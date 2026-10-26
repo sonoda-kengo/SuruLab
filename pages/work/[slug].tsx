@@ -45,7 +45,7 @@ export default function ProjectDetail({ project, locale: pageLocale }: Props) {
             fontWeight={700}
             sx={{ display: 'block', mt: 6 }}
           >
-            {text.category} · {project.period}
+            {text.category} · {text.period}
           </Typography>
           <Typography
             component='h1'

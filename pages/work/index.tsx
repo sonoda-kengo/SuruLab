@@ -8,20 +8,142 @@ import { ProjectCard } from 'components/work/project-card';
 import { getSiteLocale, siteCopy } from 'features/i18n/site-copy';
 import { projects } from 'features/work/projects';
 
-const career = {
+const career: Record<
+  'en' | 'ja',
+  {
+    period: string;
+    company: string;
+    place: string;
+    roles: { period: string; title: string; details?: string[] }[];
+  }[]
+> = {
   en: [
-    ['Apr 2026 — now', 'Freelance', 'Full Stack / AI Engineer', 'Amsterdam · Remote'],
-    ['Nov 2024 — Dec 2025', 'Freelance', 'Product Manager', 'Tokyo · Hybrid'],
-    ['Nov 2022 — Dec 2025', 'Freelance', 'Backend Engineer', 'Tokyo · Hybrid'],
-    ['Apr 2021 — Mar 2023', 'capa', 'Backend Engineer', 'Tokyo'],
-    ['Jun 2020 — Mar 2021', 'capa', 'Software Engineering Intern', 'Tokyo'],
+    {
+      period: 'Apr 2026 — Present',
+      company: 'Freelance',
+      place: 'Amsterdam · Remote',
+      roles: [
+        {
+          period: 'Apr 2026 — Present',
+          title: 'Full Stack / AI Engineer',
+          details: [
+            'Led internal AI agent development from requirements gathering through production deployment.',
+            'Used stakeholder interviews and process analysis to define requirements and automation opportunities.',
+            'Designed Mastra agent workflows, set scope and priorities, and iterated based on user feedback.',
+          ],
+        },
+      ],
+    },
+    {
+      period: 'Nov 2022 — Dec 2025',
+      company: 'Freelance',
+      place: 'Tokyo · Hybrid',
+      roles: [
+        {
+          period: 'Nov 2024 — Dec 2025',
+          title: 'Product Manager',
+          details: [
+            'Led end-to-end software delivery, from requirements through maintenance and support.',
+            'Managed client communication, project plans, delivery schedules, and stakeholder expectations.',
+            'Designed and built backend systems with Python, FastAPI, and PostgreSQL; coordinated releases and operations.',
+          ],
+        },
+        {
+          period: 'Nov 2022 — Dec 2025',
+          title: 'Backend Engineer',
+          details: [
+            'Built backend systems and REST APIs for a hotel operations platform.',
+            'Worked on database design, performance, automated tests, group reservations, notifications, and operational workflows.',
+            'Stack: Python, Django, PostgreSQL, Redis, Docker, and AWS.',
+          ],
+        },
+      ],
+    },
+    {
+      period: 'Apr 2021 — Mar 2023',
+      company: 'capa',
+      place: 'Tokyo',
+      roles: [
+        {
+          period: 'Apr 2021 — Mar 2023',
+          title: 'Backend Engineer · Full-time',
+          details: [
+            'Developed web applications and CAD/BIM-related systems for the architecture, engineering, and construction industry.',
+            'Built PHP and JavaScript applications, browser-based 3D data tools, and React dashboards for construction project management.',
+          ],
+        },
+      ],
+    },
+    {
+      period: 'Jun 2020 — Mar 2021',
+      company: 'capa',
+      place: 'Tokyo',
+      roles: [{ period: 'Jun 2020 — Mar 2021', title: 'Junior Software Engineer Internship' }],
+    },
   ],
   ja: [
-    ['2026年4月 — 現在', 'Freelance', 'Full Stack / AI Engineer', 'Amsterdam · Remote'],
-    ['2024年11月 — 2025年12月', 'Freelance', 'Product Manager', 'Tokyo · Hybrid'],
-    ['2022年11月 — 2025年12月', 'Freelance', 'Backend Engineer', 'Tokyo · Hybrid'],
-    ['2021年4月 — 2023年3月', 'capa', 'Backend Engineer', 'Tokyo'],
-    ['2020年6月 — 2021年3月', 'capa', 'Software Engineering Intern', 'Tokyo'],
+    {
+      period: '2026年4月 — 現在',
+      company: 'Freelance',
+      place: 'Amsterdam · Remote',
+      roles: [
+        {
+          period: '2026年4月 — 現在',
+          title: 'Full Stack / AI Engineer',
+          details: [
+            '要件整理から本番導入まで、社内向けAIエージェントの開発を主導。',
+            '関係者へのヒアリングと業務分析を通じて、要件とAIによる自動化の機会を特定。',
+            'Mastraでエージェントフローを設計し、スコープや優先順位を決め、利用者のフィードバックをもとに改善。',
+          ],
+        },
+      ],
+    },
+    {
+      period: '2022年11月 — 2025年12月',
+      company: 'Freelance',
+      place: 'Tokyo · Hybrid',
+      roles: [
+        {
+          period: '2024年11月 — 2025年12月',
+          title: 'Product Manager',
+          details: [
+            '要件整理から開発、保守まで、ソフトウェア開発プロジェクトを主導。',
+            '顧客との連絡、計画・納期管理、関係者との調整を担当。',
+            'Python、FastAPI、PostgreSQLによるバックエンド設計・実装と、リリース後の運用支援を担当。',
+          ],
+        },
+        {
+          period: '2022年11月 — 2025年12月',
+          title: 'Backend Engineer',
+          details: [
+            'ホテル運用プラットフォームのバックエンドとREST APIを開発。',
+            'データベース設計、性能改善、自動テスト、団体予約、通知、運用フローを担当。',
+            '技術スタック：Python、Django、PostgreSQL、Redis、Docker、AWS。',
+          ],
+        },
+      ],
+    },
+    {
+      period: '2021年4月 — 2023年3月',
+      company: 'capa',
+      place: 'Tokyo',
+      roles: [
+        {
+          period: '2021年4月 — 2023年3月',
+          title: 'Backend Engineer · Full-time',
+          details: [
+            '建築・エンジニアリング・建設分野のWebアプリやCAD／BIM関連システムを開発。',
+            'PHP・JavaScriptのWebアプリ、3Dデータのブラウザー表示機能、施工管理用Reactダッシュボードを開発。',
+          ],
+        },
+      ],
+    },
+    {
+      period: '2020年6月 — 2021年3月',
+      company: 'capa',
+      place: 'Tokyo',
+      roles: [{ period: '2020年6月 — 2021年3月', title: 'Junior Software Engineer Internship' }],
+    },
   ],
 };
 
@@ -66,13 +188,8 @@ export default function Work() {
         </Box>
 
         <Box component='section' sx={{ mb: { xs: 10, md: 14 } }}>
-          {projects.map((project, index) => (
-            <ProjectCard
-              key={project.slug}
-              project={project}
-              locale={locale}
-              index={`0${index + 1}`}
-            />
+          {projects.map((project) => (
+            <ProjectCard key={project.slug} project={project} locale={locale} />
           ))}
         </Box>
 
@@ -102,9 +219,9 @@ export default function Work() {
             </Grid>
             <Grid item xs={12} md={8}>
               <Stack>
-                {career[locale].map(([period, company, role, place]) => (
+                {career[locale].map(({ period, company, place, roles }) => (
                   <Stack
-                    key={`${period}-${role}`}
+                    key={`${period}-${company}`}
                     direction={{ xs: 'column', sm: 'row' }}
                     spacing={{ xs: 0.5, sm: 2 }}
                     sx={{ py: 2, borderBottom: '1px solid', borderColor: 'divider' }}
@@ -112,12 +229,35 @@ export default function Work() {
                     <Typography variant='body2' color='text.secondary' sx={{ minWidth: 160 }}>
                       {period}
                     </Typography>
-                    <Box flex={1}>
-                      <Typography fontWeight={700}>{role}</Typography>
+                    <Stack flex={1} spacing={1.2}>
+                      {roles.map((role) => (
+                        <Box key={`${role.period}-${role.title}`}>
+                          {roles.length > 1 && (
+                            <Typography variant='caption' color='text.secondary'>
+                              {role.period}
+                            </Typography>
+                          )}
+                          <Typography fontWeight={700}>{role.title}</Typography>
+                          {role.details && (
+                            <Box component='ul' sx={{ pl: 2.2, my: 0.75, color: 'text.secondary' }}>
+                              {role.details.map((detail) => (
+                                <Typography
+                                  component='li'
+                                  variant='body2'
+                                  key={detail}
+                                  sx={{ mb: 0.35, lineHeight: 1.6 }}
+                                >
+                                  {detail}
+                                </Typography>
+                              ))}
+                            </Box>
+                          )}
+                        </Box>
+                      ))}
                       <Typography variant='body2' color='text.secondary'>
                         {company} · {place}
                       </Typography>
-                    </Box>
+                    </Stack>
                   </Stack>
                 ))}
               </Stack>
