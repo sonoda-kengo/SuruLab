@@ -1,9 +1,9 @@
-import { ReactNode } from 'react';
+import fs from 'fs';
+import path from 'path';
 import { Box, Divider, Link as MuiLink, Stack, Typography } from '@mui/material';
 import Head from 'next/head';
 import Link from 'next/link';
-import fs from 'fs';
-import path from 'path';
+import { ReactNode } from 'react';
 import Layout from 'components/layout';
 
 type Props = { markdown: string };
@@ -53,8 +53,9 @@ function Markdown({ source }: { source: string }) {
       flushParagraph();
       flushList();
       const level = heading[1].length;
+      const headingComponent = level === 1 ? 'h2' : level === 2 ? 'h3' : 'h4';
       blocks.push(
-        <Typography key={`h-${blocks.length}`} component={`h${level + 1}`} variant={level === 1 ? 'h3' : level === 2 ? 'h5' : 'h6'} fontWeight='bold' sx={{ mt: level === 1 ? 0 : 1, mb: 1 }}>
+        <Typography key={`h-${blocks.length}`} component={headingComponent} variant={level === 1 ? 'h3' : level === 2 ? 'h5' : 'h6'} fontWeight='bold' sx={{ mt: level === 1 ? 0 : 1, mb: 1 }}>
           {renderInline(heading[2], `h-${blocks.length}`)}
         </Typography>,
       );
