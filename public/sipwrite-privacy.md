@@ -14,7 +14,7 @@ When you request an English check, SipWrite sends the text you submit, together 
 
 The check is intended to correct meaningful grammar and usage issues while preserving the writer’s meaning and voice. It is not intended to provide medical, legal, financial, or other professional advice. Avoid submitting sensitive personal information that is not needed for an English check.
 
-Groq states that inference inputs and outputs are not retained by default, but may be temporarily logged for reliability or abuse investigations for up to 30 days unless Zero Data Retention is enabled for the relevant account. Groq also states that its usage metadata is retained and that customer data may be processed or retained in the United States. These practices are governed by Groq’s current terms and data controls, which may change. See [Groq’s data handling documentation](https://console.groq.com/docs/your-data).
+We have enabled Groq’s Zero Data Retention (ZDR) control for inference APIs. Groq states that this prevents retention of inference inputs and outputs for system reliability and abuse monitoring. Groq still retains usage metadata that does not include submitted text or generated responses. SipWrite uses inference APIs and does not use Groq batch processing, fine-tuning, or LoRA features. These controls and practices are governed by Groq’s current terms and data settings and may change. See [Groq’s data handling documentation](https://console.groq.com/docs/your-data).
 
 ## Anonymous account and service records
 
