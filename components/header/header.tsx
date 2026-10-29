@@ -56,7 +56,7 @@ export default function Header() {
               src='/logo/surulab-icon.svg'
               alt=''
               aria-hidden='true'
-              sx={{ width: 32, height: 32, display: 'block' }}
+              sx={{ width: 40, height: 40, display: 'block' }}
             />
             <Typography variant='h6' component='span' fontWeight={700} letterSpacing='-0.04em'>
               SuruLab

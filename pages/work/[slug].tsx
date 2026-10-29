@@ -66,7 +66,7 @@ export default function ProjectDetail({ project, locale: pageLocale }: Props) {
         <Grid
           container
           spacing={{ xs: 4, md: 8 }}
-          sx={{ py: { xs: 4, md: 6 }, borderTop: '1px solid', borderColor: 'divider' }}
+          sx={{ py: { xs: 4, md: 6 } }}
         >
           <Grid item xs={12} md={4}>
             <Typography variant='overline' color='text.secondary' letterSpacing={1.3}>
@@ -112,16 +112,40 @@ export default function ProjectDetail({ project, locale: pageLocale }: Props) {
         </Box>
 
         <Box sx={{ mt: { xs: 8, md: 12 }, py: 4, borderTop: '1px solid', borderColor: 'divider' }}>
-          <Button
-            component={Link}
-            href='/contact'
-            locale={locale}
-            variant='contained'
-            endIcon={<ArrowForward />}
-            sx={{ borderRadius: 99, px: 2.5, py: 1.2 }}
-          >
-            {copy.detail.contact}
-          </Button>
+          <Stack direction={{ xs: 'column', sm: 'row' }} spacing={1.5}>
+            <Button
+              component={Link}
+              href='/contact'
+              locale={locale}
+              variant='contained'
+              endIcon={<ArrowForward />}
+              sx={{ borderRadius: 99, px: 2.5, py: 1.2 }}
+            >
+              {copy.detail.contact}
+            </Button>
+            {project.slug === 'sipwrite' && (
+              <>
+                <Button
+                  component={Link}
+                  href='/sipwrite/privacy'
+                  locale={locale}
+                  variant='outlined'
+                  sx={{ borderRadius: 99, px: 2.5, py: 1.2 }}
+                >
+                  {locale === 'ja' ? 'プライバシーポリシー' : 'Privacy Policy'}
+                </Button>
+                <Button
+                  component={Link}
+                  href='/sipwrite/support'
+                  locale={locale}
+                  variant='outlined'
+                  sx={{ borderRadius: 99, px: 2.5, py: 1.2 }}
+                >
+                  {locale === 'ja' ? 'サポート' : 'Support'}
+                </Button>
+              </>
+            )}
+          </Stack>
         </Box>
       </>
     </Layout>
