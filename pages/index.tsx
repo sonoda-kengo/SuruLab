@@ -25,14 +25,14 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
   const experience =
     locale === 'ja'
       ? [
-          ['2026年4月 —', 'Freelance · Mastraを使ったAIエージェント開発'],
-          ['2024 — 2025', 'Freelance · Product Manager'],
-          ['2022 — 2025', 'Freelance · Backend Engineer'],
+          ['2026年4月 —', 'Contrea, Inc. · Full Stack / AI Engineer'],
+          ['2024 — 2025', '株式会社Kiei · Product Manager'],
+          ['2022 — 2025', 'Sourcemaker · Backend Engineer'],
         ]
       : [
-          ['Apr 2026 — now', 'Freelance · AI agent development with Mastra'],
-          ['2024 — 2025', 'Freelance · Product Manager'],
-          ['2022 — 2025', 'Freelance · Backend Engineer'],
+          ['Apr 2026 — now', 'Contrea, Inc. · Full Stack / AI Engineer'],
+          ['2024 — 2025', 'Kiei, Inc. · Product Manager'],
+          ['2022 — 2025', 'Sourcemaker · Backend Engineer'],
         ];
 
   return (

@@ -13,6 +13,7 @@ const career: Record<
   {
     period: string;
     company: string;
+    arrangement?: string;
     place: string;
     roles: { period: string; title: string; details?: string[] }[];
   }[]
@@ -20,117 +21,141 @@ const career: Record<
   en: [
     {
       period: 'Apr 2026 — Present',
-      company: 'Freelance',
+      company: 'Contrea, Inc.',
+      arrangement: 'Contract',
       place: 'Amsterdam · Remote',
       roles: [
         {
           period: 'Apr 2026 — Present',
           title: 'Full Stack / AI Engineer',
           details: [
-            'Led internal AI agent development from requirements gathering through production deployment.',
-            'Used stakeholder interviews and process analysis to define requirements and automation opportunities.',
-            'Designed Mastra agent workflows, set scope and priorities, and iterated based on user feedback.',
+            'Building an AI platform that transforms hospital PDFs into scripts, storyboards, narration, and captions with TypeScript, Mastra, Gemini, PostgreSQL, and GCP.',
+            'Developing AI agent and human-in-the-loop workflows, backend APIs, and a Nuxt production interface.',
+            'Owning technical design, implementation, deployment, and production operations.',
           ],
         },
       ],
     },
     {
-      period: 'Nov 2022 — Dec 2025',
-      company: 'Freelance',
+      period: 'Nov 2024 — Dec 2025',
+      company: '株式会社Kiei',
+      arrangement: 'Contract',
       place: 'Tokyo · Hybrid',
       roles: [
         {
           period: 'Nov 2024 — Dec 2025',
           title: 'Product Manager',
           details: [
-            'Led end-to-end software delivery, from requirements through maintenance and support.',
-            'Managed client communication, project plans, delivery schedules, and stakeholder expectations.',
-            'Designed and built backend systems with Python, FastAPI, and PostgreSQL; coordinated releases and operations.',
+            'Led end-to-end software projects, from requirements gathering through maintenance and support.',
+            'Managed client communication, project planning, delivery schedules, and stakeholder expectations.',
+            'Designed backend systems with Python, FastAPI, and PostgreSQL; coordinated scope, releases, and ongoing operations.',
+            'Worked directly with stakeholders from requirements through deployment, including Whisper-based transcription and speaker diarization systems.',
           ],
         },
+      ],
+    },
+    {
+      period: 'Nov 2022 — Dec 2025',
+      company: 'Sourcemaker',
+      arrangement: 'Contract',
+      place: 'Tokyo · Hybrid',
+      roles: [
         {
           period: 'Nov 2022 — Dec 2025',
           title: 'Backend Engineer',
           details: [
             'Built backend systems and REST APIs for a hotel operations platform.',
-            'Worked on database design, performance, automated tests, group reservations, notifications, and operational workflows.',
-            'Stack: Python, Django, PostgreSQL, Redis, Docker, and AWS.',
+            'Improved performance by resolving N+1 queries and implementing caching; built CSV/PDF, bulk-processing, notification, and audit-history features.',
+            'Contributed to frontend development and automated testing while working directly with stakeholders.',
+            'Stack: Python, Django, MySQL, Redis, Docker, and AWS.',
           ],
         },
       ],
     },
     {
       period: 'Apr 2021 — Mar 2023',
-      company: 'capa',
+      company: 'CAPA Inc.',
       place: 'Tokyo',
       roles: [
         {
           period: 'Apr 2021 — Mar 2023',
-          title: 'Backend Engineer · Full-time',
+          title: 'Software Engineer · Full-time',
           details: [
-            'Developed web applications and CAD/BIM-related systems for the architecture, engineering, and construction industry.',
-            'Built PHP and JavaScript applications, browser-based 3D data tools, and React dashboards for construction project management.',
+            'Developed CAD/BIM-related web applications for the architecture, engineering, and construction industry using PHP, JavaScript, and React.',
+            'Built browser-based 3D visualization and construction-management functionality.',
           ],
         },
       ],
     },
     {
       period: 'Jun 2020 — Mar 2021',
-      company: 'capa',
+      company: 'CAPA Inc.',
       place: 'Tokyo',
-      roles: [{ period: 'Jun 2020 — Mar 2021', title: 'Junior Software Engineer Internship' }],
+      roles: [{ period: 'Jun 2020 — Mar 2021', title: 'Software Engineering Intern' }],
     },
   ],
   ja: [
     {
       period: '2026年4月 — 現在',
-      company: 'Freelance',
+      company: 'Contrea, Inc.',
+      arrangement: 'Contract',
       place: 'Amsterdam · Remote',
       roles: [
         {
           period: '2026年4月 — 現在',
           title: 'Full Stack / AI Engineer',
           details: [
-            '要件整理から本番導入まで、社内向けAIエージェントの開発を主導。',
-            '関係者へのヒアリングと業務分析を通じて、要件とAIによる自動化の機会を特定。',
-            'Mastraでエージェントフローを設計し、スコープや優先順位を決め、利用者のフィードバックをもとに改善。',
+            '病院のPDFから台本、絵コンテ、ナレーション、字幕を生成するAIプラットフォームを開発。TypeScript、Mastra、Gemini、PostgreSQL、GCPを使用。',
+            '人による確認を組み込んだAIエージェントフロー、バックエンドAPI、Nuxtの本番用インターフェースを開発。',
+            '技術設計、実装、デプロイ、本番運用を担当。',
           ],
         },
       ],
     },
     {
-      period: '2022年11月 — 2025年12月',
-      company: 'Freelance',
+      period: '2024年11月 — 2025年12月',
+      company: 'Kiei, Inc.',
+      arrangement: 'Contract',
       place: 'Tokyo · Hybrid',
       roles: [
         {
           period: '2024年11月 — 2025年12月',
           title: 'Product Manager',
           details: [
-            '要件整理から開発、保守まで、ソフトウェア開発プロジェクトを主導。',
-            '顧客との連絡、計画・納期管理、関係者との調整を担当。',
-            'Python、FastAPI、PostgreSQLによるバックエンド設計・実装と、リリース後の運用支援を担当。',
+            '要件整理から保守まで、ソフトウェア開発プロジェクトを一貫して推進。',
+            '顧客との連絡、計画、納期、関係者の期待値を管理。',
+            'Python、FastAPI、PostgreSQLを用いたバックエンドを設計し、スコープやリリース計画を調整。',
+            'Whisperを用いた文字起こしと話者ダイアライゼーションの仕組みを開発し、要件定義から導入まで関係者と協業。',
           ],
         },
+      ],
+    },
+    {
+      period: '2022年11月 — 2025年12月',
+      company: 'Sourcemaker',
+      arrangement: 'Contract',
+      place: 'Tokyo · Hybrid',
+      roles: [
         {
           period: '2022年11月 — 2025年12月',
           title: 'Backend Engineer',
           details: [
             'ホテル運用プラットフォームのバックエンドとREST APIを開発。',
-            'データベース設計、性能改善、自動テスト、団体予約、通知、運用フローを担当。',
-            '技術スタック：Python、Django、PostgreSQL、Redis、Docker、AWS。',
+            'N+1クエリの解消とキャッシュ導入で性能を改善。CSV／PDF出力、一括処理、通知、監査履歴機能を開発。',
+            '関係者と連携し、自動テストやフロントエンド開発にも参加。',
+            '技術スタック：Python、Django、MySQL、Redis、Docker、AWS。',
           ],
         },
       ],
     },
     {
       period: '2021年4月 — 2023年3月',
-      company: 'capa',
+      company: 'CAPA Inc.',
       place: 'Tokyo',
       roles: [
         {
           period: '2021年4月 — 2023年3月',
-          title: 'Backend Engineer · Full-time',
+          title: 'Software Engineer · Full-time',
           details: [
             '建築・エンジニアリング・建設分野のWebアプリやCAD／BIM関連システムを開発。',
             'PHP・JavaScriptのWebアプリ、3Dデータのブラウザー表示機能、施工管理用Reactダッシュボードを開発。',
@@ -140,9 +165,9 @@ const career: Record<
     },
     {
       period: '2020年6月 — 2021年3月',
-      company: 'capa',
+      company: 'CAPA Inc.',
       place: 'Tokyo',
-      roles: [{ period: '2020年6月 — 2021年3月', title: 'Junior Software Engineer Internship' }],
+      roles: [{ period: '2020年6月 — 2021年3月', title: 'Software Engineering Intern' }],
     },
   ],
 };
@@ -219,7 +244,7 @@ export default function Work() {
             </Grid>
             <Grid item xs={12} md={8}>
               <Stack>
-                {career[locale].map(({ period, company, place, roles }) => (
+                {career[locale].map(({ period, company, arrangement, place, roles }) => (
                   <Stack
                     key={`${period}-${company}`}
                     direction={{ xs: 'column', sm: 'row' }}
@@ -230,6 +255,9 @@ export default function Work() {
                       {period}
                     </Typography>
                     <Stack flex={1} spacing={1.2}>
+                      <Typography variant='body2' color='text.secondary'>
+                        {company}{arrangement ? ` · ${arrangement}` : ''} · {place}
+                      </Typography>
                       {roles.map((role) => (
                         <Box key={`${role.period}-${role.title}`}>
                           {roles.length > 1 && (
@@ -252,11 +280,8 @@ export default function Work() {
                               ))}
                             </Box>
                           )}
-                        </Box>
-                      ))}
-                      <Typography variant='body2' color='text.secondary'>
-                        {company} · {place}
-                      </Typography>
+                      </Box>
+                    ))}
                     </Stack>
                   </Stack>
                 ))}
