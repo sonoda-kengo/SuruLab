@@ -1,38 +1,34 @@
 import ArrowForward from '@mui/icons-material/ArrowForward';
 import { Box, Button, Grid, Link as MuiLink, Stack, Typography } from '@mui/material';
-import { GetStaticProps, NextPage } from 'next';
+import { NextPage } from 'next';
 import Head from 'next/head';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import Layout from 'components/layout';
 import { ProjectCard } from 'components/work/project-card';
-import { getSiteLocale, SiteLocale, siteCopy } from 'features/i18n/site-copy';
-import { fetchArticles } from 'features/rss/fetchArticles';
-import LatestNoteArticle from 'features/rss/latest-note-article';
+import { getSiteLocale, siteCopy } from 'features/i18n/site-copy';
 import { projects } from 'features/work/projects';
-import { IArticle } from 'type/types';
 
-interface Props {
-  articles: IArticle[];
-  locale: SiteLocale;
-}
-
-const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
+const Home: NextPage = () => {
   const router = useRouter();
-  const locale = getSiteLocale(router.locale ?? pageLocale);
+  const locale = getSiteLocale(router.locale);
   const copy = siteCopy[locale];
-  const featuredProjects = projects.slice(0, 3);
+  const featuredProjects = projects.slice(0, 4);
   const experience =
     locale === 'ja'
       ? [
           ['2026年4月 —', 'Contrea, Inc. · Full Stack / AI Engineer'],
           ['2024 — 2025', '株式会社Kiei · Product Manager'],
           ['2022 — 2025', 'Sourcemaker · Backend Engineer'],
+          ['2021年4月 — 2023年3月', 'CAPA Inc. · Software Engineer'],
+          ['2020年6月 — 2021年3月', 'CAPA Inc. · Software Engineering Intern'],
         ]
       : [
           ['Apr 2026 — now', 'Contrea, Inc. · Full Stack / AI Engineer'],
           ['2024 — 2025', 'Kiei, Inc. · Product Manager'],
           ['2022 — 2025', 'Sourcemaker · Backend Engineer'],
+          ['Apr 2021 — Mar 2023', 'CAPA Inc. · Software Engineer'],
+          ['Jun 2020 — Mar 2021', 'CAPA Inc. · Software Engineering Intern'],
         ];
 
   return (
@@ -48,7 +44,13 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
 
         <Box
           component='section'
-          sx={{ pt: { xs: 9, md: 15 }, pb: { xs: 10, md: 16 }, maxWidth: 920 }}
+          sx={{
+            pt: { xs: 8, md: 13 },
+            pb: { xs: 9, md: 12 },
+            maxWidth: 1040,
+            borderBottom: '1px solid',
+            borderColor: 'divider',
+          }}
         >
           <Typography
             variant='overline'
@@ -61,9 +63,36 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
           <Typography
             component='h1'
             variant='h1'
-            sx={{ mt: 2.5, fontSize: { xs: '3.35rem', sm: '4.6rem', md: '6rem' }, maxWidth: 900 }}
+            sx={{
+              mt: 2.5,
+              fontSize:
+                locale === 'ja'
+                  ? { xs: '2.25rem', sm: '3.5rem', md: '5rem' }
+                  : { xs: '3rem', sm: '4.2rem', md: '5.5rem' },
+              maxWidth: locale === 'ja' ? 1040 : 900,
+              letterSpacing: locale === 'ja' ? 0 : '-0.045em',
+              lineHeight: locale === 'ja' ? 1.2 : 1.02,
+              ...(locale === 'ja' && {
+                fontFamily: '"Zen Kaku Gothic Antique", sans-serif',
+                fontWeight: 700,
+              }),
+            }}
           >
-            {copy.home.title}
+            {locale === 'ja' ? (
+              <>
+                <Box component='span' sx={{ display: 'block' }}>
+                  課題の整理から、
+                </Box>
+                <Box component='span' sx={{ display: 'block' }}>
+                  設計・開発・
+                  <Box component='span' sx={{ display: { xs: 'block', sm: 'inline' } }}>
+                    運用まで。
+                  </Box>
+                </Box>
+              </>
+            ) : (
+              copy.home.title
+            )}
           </Typography>
           <Typography
             variant='h6'
@@ -104,7 +133,7 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
           </Typography>
         </Box>
 
-        <Box component='section' sx={{ mb: { xs: 10, md: 15 } }}>
+        <Box id='selected-work' component='section' sx={{ mb: { xs: 10, md: 15 }, pt: { xs: 7, md: 10 } }}>
           <Stack
             direction={{ xs: 'column', md: 'row' }}
             justifyContent='space-between'
@@ -123,7 +152,14 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
               <Typography
                 component='h2'
                 variant='h2'
-                sx={{ mt: 1.2, fontSize: { xs: '2.3rem', md: '3.25rem' } }}
+                sx={{
+                  mt: 1.2,
+                  fontSize: { xs: '2rem', md: '2.75rem' },
+                  ...(locale === 'ja' && {
+                    fontFamily: '"Zen Kaku Gothic Antique", sans-serif',
+                    fontWeight: 700,
+                  }),
+                }}
               >
                 {copy.home.workTitle}
               </Typography>
@@ -151,6 +187,7 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
         </Box>
 
         <Box
+          id='experience'
           component='section'
           sx={{
             py: { xs: 5, md: 7 },
@@ -173,7 +210,14 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
               <Typography
                 component='h2'
                 variant='h2'
-                sx={{ mt: 1.2, fontSize: { xs: '2.3rem', md: '3rem' } }}
+                sx={{
+                  mt: 1.2,
+                  fontSize: { xs: '2rem', md: '2.75rem' },
+                  ...(locale === 'ja' && {
+                    fontFamily: '"Zen Kaku Gothic Antique", sans-serif',
+                    fontWeight: 700,
+                  }),
+                }}
               >
                 {copy.home.experienceTitle}
               </Typography>
@@ -212,56 +256,20 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
           </Grid>
         </Box>
 
-        {articles.length > 0 && (
-          <Box component='section' sx={{ mb: { xs: 10, md: 15 } }}>
+        <Box
+          component='section'
+          sx={{ bgcolor: '#ece8df', borderRadius: 3, p: { xs: 3, sm: 5, md: 7 }, mb: 2 }}
+        >
+          {copy.home.contactEyebrow && (
             <Typography
               variant='overline'
               color='secondary.main'
               letterSpacing={1.5}
               fontWeight={700}
             >
-              {copy.home.notesEyebrow}
+              {copy.home.contactEyebrow}
             </Typography>
-            <Stack
-              direction='row'
-              justifyContent='space-between'
-              alignItems='baseline'
-              sx={{ mt: 1.2, mb: 3 }}
-            >
-              <Typography
-                component='h2'
-                variant='h2'
-                sx={{ fontSize: { xs: '2.3rem', md: '3.25rem' } }}
-              >
-                {copy.home.notesTitle}
-              </Typography>
-              <MuiLink
-                component={Link}
-                href='/blog'
-                locale={locale}
-                underline='hover'
-                color='text.primary'
-                fontWeight={700}
-              >
-                {copy.home.notesMore}
-              </MuiLink>
-            </Stack>
-            <LatestNoteArticle articleCount={2} articles={articles} />
-          </Box>
-        )}
-
-        <Box
-          component='section'
-          sx={{ bgcolor: '#ece8df', borderRadius: 3, p: { xs: 3, sm: 5, md: 7 }, mb: 2 }}
-        >
-          <Typography
-            variant='overline'
-            color='secondary.main'
-            letterSpacing={1.5}
-            fontWeight={700}
-          >
-            {copy.home.contactEyebrow}
-          </Typography>
+          )}
           <Typography
             component='h2'
             variant='h2'
@@ -294,11 +302,6 @@ const Home: NextPage<Props> = ({ articles, locale: pageLocale }) => {
       </>
     </Layout>
   );
-};
-
-export const getStaticProps: GetStaticProps<Props> = async ({ locale }) => {
-  const articles = await fetchArticles();
-  return { props: { articles, locale: getSiteLocale(locale) }, revalidate: 60 };
 };
 
 export default Home;

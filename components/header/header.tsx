@@ -28,7 +28,6 @@ export default function Header() {
   const links = [
     { href: '/work', label: nav.work },
     { href: '/about', label: nav.about },
-    { href: '/blog', label: nav.notes },
     { href: '/contact', label: nav.contact },
   ];
 

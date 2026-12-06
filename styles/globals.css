@@ -1,3 +1,11 @@
+@font-face {
+  font-family: 'Zen Kaku Gothic Antique';
+  src: url('/fonts/zen-kaku-gothic-antique-home-700.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
 html,
 body {
   padding: 0;
@@ -25,4 +33,11 @@ html {
 
 * {
   box-sizing: border-box;
+}
+
+html[lang='ja'] h1,
+html[lang='ja'] h2,
+html[lang='ja'] h3 {
+  letter-spacing: 0;
+  line-height: 1.35;
 }

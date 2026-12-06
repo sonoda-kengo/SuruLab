@@ -1,0 +1,26 @@
+.preview :is(:global(#selected-work), :global(#experience)) :global(.MuiTypography-overline) {
+  display: none;
+}
+
+.preview :is(:global(#selected-work), :global(#experience)) h2 {
+  margin-top: 0;
+  font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+  line-height: 1.25;
+}
+
+.preview :global(#selected-work) :global(a[href*='/work/']) {
+  background: #fff;
+  border-left: 1px solid rgba(0, 0, 0, .12);
+  border-radius: 0;
+  padding-inline: clamp(16px, 4vw, 36px);
+  margin-bottom: 12px;
+}
+
+.preview :global(#selected-work) :global(a[href*='/work/']):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.preview :global(#selected-work) :global(a[href*='/work/'] .MuiTypography-overline) {
+  display: block;
+}

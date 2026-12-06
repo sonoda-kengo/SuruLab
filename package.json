@@ -19,6 +19,9 @@
     "storybook": "start-storybook -p 6006 -s ./public",
     "build-storybook": "build-storybook -s public"
   },
+  "volta": {
+    "node": "24.10.0"
+  },
   "dependencies": {
     "@emotion/react": "^11.10.5",
     "@emotion/styled": "^11.10.5",
@@ -28,7 +31,6 @@
     "@types/react": "18.0.25",
     "@types/react-dom": "18.0.9",
     "@types/three": "^0.184.0",
-    "axios": "^1.7.2",
     "eslint": "8.28.0",
     "eslint-config-next": "13.0.5",
     "fast-xml-parser": "^4.4.0",
