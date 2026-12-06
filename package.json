@@ -2,6 +2,7 @@
   "name": "SuruLab",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@9.10.0",
   "engines": {
     "node": ">=24 <25"
   },
@@ -10,7 +11,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint --dir src",
-    "lint:fix": "yarn lint --fix",
+    "lint:fix": "pnpm run lint --fix",
     "format": "prettier --check --ignore-path .gitignore .",
     "format:fix": "prettier --write --ignore-path .gitignore .",
     "test": "jest --watch",
