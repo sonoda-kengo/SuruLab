@@ -20,15 +20,21 @@ export function ProjectCard({ project, locale }: ProjectCardProps) {
       sx={{
         display: 'block',
         color: 'inherit',
-        borderTop: '1px solid',
+        border: '1px solid',
         borderColor: 'divider',
-        py: { xs: 3, md: 3.5 },
+        borderLeft: '3px solid',
+        borderLeftColor: 'secondary.main',
+        borderRadius: 2,
+        bgcolor: 'rgba(255,255,255,0.42)',
+        px: { xs: 2, md: 3 },
+        py: { xs: 2.5, md: 3 },
+        mb: 1.5,
         '&:hover .project-arrow': { transform: 'translate(3px, -3px)', color: 'secondary.main' },
         '&:hover .project-title': { color: 'secondary.main' },
       }}
     >
       <Stack direction={{ xs: 'column', md: 'row' }} spacing={{ xs: 1.2, md: 3 }}>
-        <Box sx={{ minWidth: { md: 164 }, pt: 0.4 }}>
+        <Box sx={{ width: { md: 234 }, minWidth: { md: 234 }, flexShrink: 0, pt: 0.4 }}>
           <Typography variant='overline' color='text.secondary' letterSpacing={1}>
             {text.period}
           </Typography>

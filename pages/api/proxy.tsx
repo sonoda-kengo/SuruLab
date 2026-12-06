@@ -1,5 +1,4 @@
 import { NextApiHandler } from 'next';
-import fetch from 'node-fetch';
 
 const proxy: NextApiHandler = async (req, res) => {
   const { url } = req.query;

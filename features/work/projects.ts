@@ -46,6 +46,30 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: 'oranda-hiroba',
+    category: { en: 'Community platform · The Netherlands', ja: 'コミュニティプラットフォーム · オランダ' },
+    period: { en: '2026 —', ja: '2026年 —' },
+    title: { en: 'Oranda Hiroba', ja: 'オランダひろば' },
+    summary: {
+      en: 'A community bulletin board for people in the Netherlands, with category, region, and keyword search, posting, and photo sharing.',
+      ja: 'オランダ在住者向けの掲示板。カテゴリ・地域・キーワード検索、投稿、写真共有に対応。',
+    },
+    role: { en: 'Product design & full-stack engineering', ja: 'プロダクト設計・フルスタック開発' },
+    stack: ['Next.js', 'TypeScript', 'FastAPI', 'Python', 'PostgreSQL', 'Supabase Storage', 'Docker', 'Vercel'],
+    highlights: {
+      en: [
+        'Built a searchable bulletin board with category and region filters, sorting, and post details.',
+        'Implemented post creation, editing, closing, and deletion, with photo uploads to private storage.',
+        'Set up database migrations and staged and production deployment workflows.',
+      ],
+      ja: [
+        'カテゴリ・地域・キーワードで絞り込める掲示板と、並び替え・投稿詳細を実装。',
+        '投稿の作成・編集・終了・削除と、非公開ストレージへの写真アップロードを開発。',
+        'データベースのマイグレーションと、ステージング・本番のデプロイ手順を整備。',
+      ],
+    },
+  },
+  {
     slug: 'ai-workflows',
     category: {
       en: 'AI engineering · Contrea, Inc. · Contract',
